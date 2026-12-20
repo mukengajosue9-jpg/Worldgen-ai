@@ -1,0 +1,20 @@
+WORLDGEN-AI - NOUVELLE ICONE ANDROID
+
+Ce paquet contient :
+- assets/icon.png : icone source 1024 x 1024 pour Android.
+- .github/workflows/build-apk.yml : workflow qui genere les icones Android puis construit l'APK.
+
+INSTALLATION DANS LE DEPOT GITHUB EXISTANT :
+1. Ne supprimez pas index.html ni les autres fichiers du projet.
+2. Televersez le dossier assets avec assets/icon.png a la racine du depot.
+3. Remplacez le fichier .github/workflows/build-apk.yml par celui fourni ici.
+   Si GitHub ne permet pas de televerser un dossier, creez d'abord le dossier assets,
+   puis televersez icon.png dedans. Pour le workflow, remplacez son contenu complet.
+4. Faites Commit changes.
+5. Ouvrez Actions, lancez "Build Worldgen-ai APK" avec Run workflow si le build ne demarre pas automatiquement.
+6. Quand le build est termine avec succes, ouvrez l'execution puis Artifacts et telechargez Worldgen-ai-APK.
+7. Installez le nouvel APK. Android peut demander de mettre a jour l'application existante.
+
+IMPORTANT : ce paquet ne contient pas index.html et ne change pas le site web.
+Il modifie seulement l'icone de l'application Android generee par ce workflow.
+L'ancien APK deja installe ne changera pas avant installation du nouvel APK.
